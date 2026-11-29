@@ -12,7 +12,7 @@ long line_total(long price, long quantity) {
 long order_total(const std::vector<Line>& lines, long discount_percent) {
     long subtotal = 0;
     for (const auto& [price, quantity] : lines) {
-        subtotal += line_total(price, quantity);
+        subtotal += price * quantity;
     }
     return shop::add_tax(shop::apply_discount(subtotal, discount_percent));
 }
