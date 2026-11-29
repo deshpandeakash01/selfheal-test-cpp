@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.20)
+cmake_minimum_required(VERSION 9.0)
 project(selfheal_test LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
