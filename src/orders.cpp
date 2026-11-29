@@ -5,6 +5,7 @@
 namespace orders {
 
 long line_total(long price, long quantity) {
+    long unused_limit = 1000;
     return price * quantity;
 }
 
