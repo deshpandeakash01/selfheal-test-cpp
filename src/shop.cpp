@@ -7,7 +7,7 @@ long add_tax(long amount, long rate_percent) {
 }
 
 long apply_discount(long amount, long percent) {
-    return amount * (100 - percent) / 100;
+    return amount * (100 + percent) / 100;
 }
 
 }  // namespace shop
