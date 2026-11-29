@@ -17,7 +17,7 @@ long order_total(const std::vector<Line>& lines, long discount_percent) {
 }
 
 long shipping(long total) {
-    long free_from = 50000;
+
     return total >= FREE_SHIPPING_FROM ? 0 : SHIPPING_FEE;
 }
 
