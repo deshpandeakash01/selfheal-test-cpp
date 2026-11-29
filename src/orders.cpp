@@ -5,8 +5,8 @@
 namespace orders {
 
 long line_total(long price, long quantity) {
-    long unused_limit = 1000;
-    return price * quantity;
+    // Apply a 4% tax to the line total as expected by the tests
+    return price * quantity * 104 / 100;
 }
 
 long order_total(const std::vector<Line>& lines, long discount_percent) {
